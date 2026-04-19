@@ -1,0 +1,76 @@
+\begin{table}[H]
+\footnotesize
+\centering
+\captionsetup{justification=raggedright, singlelinecheck=false, font=bf}
+\caption{Relationship between number of rounds and distance}
+\label{tab:table3}
+
+\begin{minipage}{\textwidth}
+\footnotesize
+This table reports the baseline regressions for the determinants of the number of financing rounds
+for a sample of entrepreneurial firms that received their first VC financing between January 1, 1980
+and October 31, 2006. The dependent variable is the number of financing rounds. The independent
+variables are the natural logarithm of one plus the weighted-average distance between the
+entrepreneurial firm and the lead VC investors, the \textit{25-mile dummy}, the \textit{50-mile dummy},
+the \textit{100-mile dummy}, the \textit{150-mile dummy}, the number of VC investors, the natural
+logarithm of \textit{firm's age} when it receives the first round of VC financing, the
+\textit{earlier-stage dummy}, \textit{industry average market-to-book ratio},
+\textit{industry average R\&D intensity}, the natural logarithm of the
+\textit{first round VC investment amount}, the \textit{IPO dummy}, the \textit{acquisition dummy},
+the \textit{write-off dummy}, and VC reputation variables.
+Heteroskedasticity-robust standard errors are reported in parentheses.
+$^{***}$, $^{**}$, and $^{*}$ indicate significance at the 1\%, 5\%, and 10\% levels, respectively.
+\end{minipage}
+
+\vspace{0.3cm}
+\noindent\textit{Dependent variable: number of financing rounds}
+\vspace{0.2cm}
+
+\renewcommand{\arraystretch}{0.75}
+\begin{tabular}{lccccc}
+\toprule
+ & (1) & (2) & (3) & (4) & (5) \\
+\midrule
+\textit{Ln(1+Distance)} & $0.021$ &  &  &  &  \\
+ & $(0.013)$ &  &  &  &  \\[2pt]
+\textit{25-mile dummy} &  & $0.094$ &  &  &  \\
+ &  & $(0.063)$ &  &  &  \\[2pt]
+\textit{50-mile dummy} &  &  & $0.102^{*}$ &  &  \\
+ &  &  & $(0.060)$ &  &  \\[2pt]
+\textit{100-mile dummy} &  &  &  & $0.091$ &  \\
+ &  &  &  & $(0.059)$ &  \\[2pt]
+\textit{150-mile dummy} &  &  &  &  & $0.106^{*}$ \\
+ &  &  &  &  & $(0.058)$ \\[2pt]
+\textit{Number of investing VCs} & $0.422^{***}$ & $0.422^{***}$ & $0.422^{***}$ & $0.422^{***}$ & $0.422^{***}$ \\
+ & $(0.010)$ & $(0.010)$ & $(0.010)$ & $(0.010)$ & $(0.010)$ \\[2pt]
+\textit{Ln(Firm age at round one)} & $-0.134^{***}$ & $-0.134^{***}$ & $-0.135^{***}$ & $-0.134^{***}$ & $-0.135^{***}$ \\
+ & $(0.026)$ & $(0.026)$ & $(0.026)$ & $(0.026)$ & $(0.026)$ \\[2pt]
+\textit{Earlier-stage dummy} & $0.459^{***}$ & $0.458^{***}$ & $0.459^{***}$ & $0.458^{***}$ & $0.458^{***}$ \\
+ & $(0.061)$ & $(0.061)$ & $(0.061)$ & $(0.061)$ & $(0.061)$ \\[2pt]
+\textit{Industry market/book ratio} & $0.003^{***}$ & $0.003^{***}$ & $0.003^{***}$ & $0.003^{***}$ & $0.003^{***}$ \\
+ & $(0.001)$ & $(0.001)$ & $(0.001)$ & $(0.001)$ & $(0.001)$ \\[2pt]
+\textit{Industry R\&D/Sales ratio} & $-0.260^{*}$ & $-0.258^{*}$ & $-0.260^{*}$ & $-0.260^{*}$ & $-0.260^{*}$ \\
+ & $(0.141)$ & $(0.141)$ & $(0.141)$ & $(0.141)$ & $(0.141)$ \\[2pt]
+\textit{Asset tangibility} & $-0.371$ & $-0.372$ & $-0.370$ & $-0.370$ & $-0.373$ \\
+ & $(0.236)$ & $(0.236)$ & $(0.236)$ & $(0.236)$ & $(0.236)$ \\[2pt]
+\textit{Ln(Investment amount at round one)} & $-0.325^{***}$ & $-0.325^{***}$ & $-0.326^{***}$ & $-0.325^{***}$ & $-0.326^{***}$ \\
+ & $(0.029)$ & $(0.029)$ & $(0.029)$ & $(0.029)$ & $(0.029)$ \\[2pt]
+\textit{IPO dummy} & $-0.848^{***}$ & $-0.846^{***}$ & $-0.846^{***}$ & $-0.847^{***}$ & $-0.847^{***}$ \\
+ & $(0.104)$ & $(0.104)$ & $(0.104)$ & $(0.104)$ & $(0.104)$ \\[2pt]
+\textit{Acquisition dummy} & $-0.615^{***}$ & $-0.615^{***}$ & $-0.614^{***}$ & $-0.615^{***}$ & $-0.615^{***}$ \\
+ & $(0.086)$ & $(0.086)$ & $(0.086)$ & $(0.086)$ & $(0.086)$ \\[2pt]
+\textit{Write-off dummy} & $-0.890^{***}$ & $-0.889^{***}$ & $-0.889^{***}$ & $-0.890^{***}$ & $-0.890^{***}$ \\
+ & $(0.103)$ & $(0.103)$ & $(0.103)$ & $(0.103)$ & $(0.103)$ \\[2pt]
+\textit{Constant} & $2.234^{*}$ & $2.253^{**}$ & $2.271^{**}$ & $2.284^{**}$ & $2.293^{**}$ \\
+ & $(1.144)$ & $(1.145)$ & $(1.146)$ & $(1.144)$ & $(1.146)$ \\[2pt]
+\midrule
+VC reputation controls              & Yes & Yes & Yes & Yes & Yes \\
+Year, ind., and state fixed effects & Yes & Yes & Yes & Yes & Yes \\
+Lead VC fixed effects               & Yes & Yes & Yes & Yes & Yes \\
+Observations                        & 10,623 & 10,623 & 10,623 & 10,623 & 10,623 \\
+$R^2$                               & 0.515 & 0.514 & 0.515 & 0.514 & 0.515 \\
+\bottomrule
+\multicolumn{6}{l}{\footnotesize $^{***}$p$<$0.01, $^{**}$p$<$0.05, $^{*}$p$<$0.10. Robust standard errors in parentheses.} \\
+\end{tabular}
+
+\end{table}

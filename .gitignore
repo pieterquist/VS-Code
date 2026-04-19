@@ -1,7 +1,8 @@
 # Data directories
 Cleaned Data/
 Raw Data/
-Output/
+Output/*
+!Output/*.tex
 
 # Jupyter
 .ipynb_checkpoints/
