@@ -1,0 +1,12 @@
+# Data directories
+Cleaned Data/
+Raw Data/
+Output/
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# OS
+.DS_Store
+.env
